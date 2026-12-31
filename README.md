@@ -12,3 +12,8 @@ SQL
 # TEAM MEMBERS
 - Aavesh 
 - Sahil
+# Branching Strategy
+- main: Stable project version
+- login: Login Module
+- attendance: Attendance module
+- reports: Reports Module
